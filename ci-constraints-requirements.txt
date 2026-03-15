@@ -48,7 +48,7 @@ imagesize==1.4.1
     # via sphinx
 iniconfig==2.0.0
     # via pytest
-jinja2==3.1.4
+jinja2==3.1.6
     # via sphinx
 markupsafe==2.1.5
     # via jinja2
@@ -103,7 +103,7 @@ pytest-xdist==3.6.1; python_version >= "3.8"
     # via cryptography (pyproject.toml)
 readme-renderer==43.0
     # via cryptography (pyproject.toml)
-requests==2.32.3
+requests==2.32.4
     # via sphinx
 ruff==0.5.1
     # via cryptography (pyproject.toml)
@@ -148,9 +148,9 @@ tomli==2.0.1
     #   pytest
 typing-extensions==4.12.2; python_version >= "3.8"
     # via mypy
-urllib3==2.2.2
+urllib3==2.6.3
     # via requests
-virtualenv==20.26.3
+virtualenv==20.36.1
     # via nox
 
 # The following packages are considered to be unsafe in a requirements file:
